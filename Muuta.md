@@ -15,6 +15,6 @@
 --> Yhdelle tulee 3 taskia (taskit ovat epätasalaatuisia, joten 3 taskia voi olla saman verran panostusta kuin 2 taskia).
 
 
-
+4. Sprintin taskien työmäärien arvioiden päivittäminen sitä mukaan kun taskeja saa valmiiksi (tai jos ei saa eli jää kesken esim. seuraavalle päivälle niin merkkaa jäljellä olevan määrän jokaiselta päivältä)
 
 
