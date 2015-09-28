@@ -2,6 +2,9 @@
 
 ### Tekemättä:
 
+* Yksikkötestit
+* Logic-paketti on vähän huono nimi paketille, jossa ei ole juurikaan logiikkaa
+
 1. Sprintin backlog:
 --> burndown-käyrä puuttuu!!
 (Tämän tekisi mielellään matike tai snuarrow? ks. arvosteluperusteet & luento 4)
