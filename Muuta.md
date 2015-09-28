@@ -1,0 +1,1 @@
+* [Luokkakaavio](https://github.com/Miniprojekti-5000/BibTeXGenerator)
