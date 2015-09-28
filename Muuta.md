@@ -21,4 +21,8 @@
 
 4. Sprintin taskien työmäärien arvioiden päivittäminen sitä mukaan kun taskeja saa valmiiksi (tai jos ei saa eli jää kesken esim. seuraavalle päivälle niin merkkaa jäljellä olevan määrän jokaiselta päivältä)
 
+5. Tarkistetaan Coberturan ja Checkstylen tulosteet läpi
 
+5. Luetaan dokumentaatio läpi jottei mitään ole jäänyt tekemättä
+
+6. Tarkistetaan Jenkinsistä että uusin buildi toimii oikeastikin
