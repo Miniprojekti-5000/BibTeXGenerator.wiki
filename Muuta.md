@@ -4,7 +4,7 @@
 
 1. Sprintin backlog:
 --> burndown-käyrä puuttuu!!
-(Tämän tekisi mielellään matike tai snuarrow?)
+(Tämän tekisi mielellään matike tai snuarrow? ks. arvosteluperusteet & luento 4)
 
 2. Product backlog
 --> backlog on DEEP (onko?)
