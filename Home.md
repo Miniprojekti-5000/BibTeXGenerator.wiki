@@ -1,1 +1,8 @@
-Welcome to the BibTeXGenerator wiki!
+Miniprojekti-5000
+
+Ryhmä:
+
+Henri Vaara
+Anton Räihä
+Maija Lantta
+Matti Lehto
