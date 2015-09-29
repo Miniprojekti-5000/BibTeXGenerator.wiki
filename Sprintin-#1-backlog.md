@@ -5,7 +5,7 @@
 |Luokat book-tyylisen viitteen ja viitevaraston esittämiseen| 100% | 100% | 100% | 100% | 100% | 0% | 0% |
 |Viite-rajapinta| 100% | 100% | 100% | 100% | 100% | 0% | 0% |
 |Käyttöliittymäluokka viitteiden lisäämiseksi käyttäjän syötteen perusteella| 100% | 100% | 100% | 100% | 100% | 20% | 20% |
-|Yksikkötestit book-tyyliselle viite- ja viitevarasto-luokille| 100% | 100% | 100% | 100% | 100% | 100% | 100% |
+|Yksikkötestit book-tyyliselle viite- ja viitevarasto-luokille| 100% | 100% | 100% | 100% | 100% | 100% | 0% |
 |Hyväksymätestien automatisointi| 100% | 100% | 100% | 100% | 100% | 100% | 100% |
 # Luo bibtexin kaikista lisätyistä lähteistä
 
