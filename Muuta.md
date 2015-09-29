@@ -1,8 +1,6 @@
 * [Luokkakaavio](https://drive.google.com/file/d/0B9JqDeES2igSQ0V5Y1lIajJpWjQ/view)
 
 ### Tekemättä:
-* Luokkakaavion päivittäminen
-* Yksikkötestit
 * Logic-paketti on vähän huono nimi paketille, jossa ei ole juurikaan logiikkaa
 
 1. Sprintin backlog:
